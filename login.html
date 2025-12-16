@@ -1,0 +1,101 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Restaurant - Login / Sign-Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <header>
+  <h1>Flavour Fusion</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="login.html">Login / Sign-Up</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="cont">
+  <form id="loginForm">
+    <h2>Login</h2>
+    <input type="email" id="loginEmail" placeholder="Email">
+    <input type="password" id="loginPass" placeholder="Password">
+    <div id="loginError" class="error"></div>
+    <button type="submit" >Login</button>
+  </form>
+  </div>
+  <br>
+  <br>
+  
+  <div class="cont2">
+  <form id="signupForm">
+    <h2>SignUp</h2>
+    <input type="text" id="signName" placeholder="Name">
+    <input type="email" id="signEmail" placeholder="Email">
+    <input type="password" id="signPass" placeholder="Password">
+    <input type="password" id="signCPass" placeholder="Confirm Password">
+    <div id="signError" class="error"></div>
+    <button type="submit">Sign-Up</button>
+  </form>
+  </div>
+</div>
+
+<script>
+  function isEmail(v) {
+    return v.indexOf("@") > 0 && v.indexOf(".") > 0;
+  }
+
+  document.getElementById("loginForm").onsubmit = function(e) {
+    e.preventDefault();
+    var email = document.getElementById("loginEmail").value.trim();
+    var pass = document.getElementById("loginPass").value.trim();
+    var err = document.getElementById("loginError");
+    err.textContent = "";
+
+    if (email === "" || pass === "") {
+      err.textContent = "Please fill all fields.";
+      return;
+    }
+    if (!isEmail(email)) {
+      err.textContent = "Enter a valid email.";
+      return;
+    }
+    if (pass.length < 6) {
+      err.textContent = "Password must be at least 6 characters.";
+      return;
+    }
+    alert("Login successful(Enjoy)");
+  };
+
+  document.getElementById("signupForm").onsubmit = function(e) {
+    e.preventDefault();
+    var name = document.getElementById("signName").value.trim();
+    var email = document.getElementById("signEmail").value.trim();
+    var pass = document.getElementById("signPass").value.trim();
+    var cpass = document.getElementById("signCPass").value.trim();
+    var err = document.getElementById("signError");
+    err.textContent = "";
+
+    if (name === "" || email === "" || pass === "" || cpass === "") {
+      err.textContent = "Please fill all fields.";
+      return;
+    }
+    if (!isEmail(email)) {
+      err.textContent = "Enter a valid email.";
+      return;
+    }
+    if (pass.length < 6) {
+      err.textContent = "Password must be at least 6 characters.";
+      return;
+    }
+    if (pass !== cpass) {
+      err.textContent = "Passwords do not match.";
+      return;
+    }
+    alert("Sign-Up successful (demo)");
+  };
+</script>
+</body>
+</html>

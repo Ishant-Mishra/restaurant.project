@@ -1,0 +1,53 @@
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Restaurant - Reviews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Flavour Fusion</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="reservation.html">Reservation</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="login.html">Login / Sign-Up</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Customer Reviews</h2>
+    <ul class="reviews-list">
+      <li><div class="reviewer">Aadi</div><div class="small">Nice taste and quick service.</div></li>
+      <li><div class="reviewer">Meera</div><div class="small">Budget-friendly and clean place.</div></li>
+      <li><div class="reviewer">Karan</div><div class="small">Good for small hangouts.</div></li>
+    </ul>
+</div>
+<div class="cont4">
+      <form id="revForm">
+        <h3>Leave a review</h3>
+        <label>Name</label>
+        <input id="rvName" type="text" placeholder="Your name">
+        <label>Review</label>
+        <textarea id="rvText" placeholder="Tell others what you liked"></textarea>
+        <div id="revError" class="error"></div>
+        <button class="button" type="submit">Post Review</button>
+      </form>
+    </div>
+<script>
+  document.getElementById('revForm').onsubmit = function(e){
+    e.preventDefault();
+    const name = document.getElementById('rvName').value.trim();
+    const text = document.getElementById('rvText').value.trim();
+    const err = document.getElementById('revError'); err.textContent = '';
+    if(!name || !text){ err.textContent = 'Please enter your name and review.'; return; }
+    const ul = document.querySelector('.reviews-list');
+    const li = document.createElement('li');
+    li.innerHTML = `<div class="reviewer">${name}</div><div class="small">${text}</div>`;
+    ul.insertBefore(li, ul.firstChild);
+    this.reset();
+  }
+</script>
+</body>
+</html>

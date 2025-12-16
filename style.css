@@ -1,0 +1,161 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff8f5;
+}
+
+header {
+  background: #ff6600;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin-right: 10px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.container {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  font-size: 30px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+form {
+  max-width: 300px;
+}
+
+input, textarea, button {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px;
+  font-size: 14px;
+  
+}
+
+button {
+  width: 250px;
+  border-radius: 6px;
+  background-color: #ff6600;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  transition: transform 0.4s;
+}
+.card:hover{
+  transform: scale(1.05);
+}
+.cont{
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  height: 300px;
+  margin-left: 200;
+  margin-right: 200;
+  transition: transform 0.4s;
+
+}
+.cont:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #aaa;
+}
+
+.cont2{
+  display: flex;
+  /* box-shadow: 0 0 10px #aaa; */
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  height: 300px;
+  margin-left: 200;
+  margin-right: 200;
+  transition: transform 0.4s;
+}
+.cont2:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #aaa;
+}
+
+.cont3{
+  display: flex;
+  box-shadow: 0 0 10px #aaa;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  height: 500px;
+  margin-left: 175;
+  margin-right: 175;
+  margin-top: 100;
+  transition: transform 0.3s
+}
+.cont3:hover{
+  transform: scale(1.05);
+  background-color: rgb(188, 186, 186);
+  color: white;
+  border: black;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.menu-item {
+  width: 200px;
+  text-align: center;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.menu-item p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.cont4{
+  display: flex;
+  box-shadow: 0 0 10px #aaa;
+  justify-content: center;
+  align-items: center;
+  border-color: black;
+  border-radius: 20px;
+  height: 300px;
+  margin-left: 300;
+  margin-right: 800;
+}
